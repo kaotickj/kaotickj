@@ -12,15 +12,15 @@ I started writing text adventures in BASIC on a TRS-80 and Commodore 64 in the e
 
 ## Featured projects
 
-A selection of my public repositories, including ongoing development work. Visit each repository for its current status and installation instructions.
+Public projects focused on Linux security, web defenses, password tools, and incident triage.
 
 | Project | Focus |
 | --- | --- |
-| [LinFo](https://github.com/kaotickj/LinFo) | Linux information gathering and security assessment tools |
-| [Plague's Voice Studio](https://github.com/kaotickj/plagues-voice-studio) | Local speech synthesis and voice-production workflows |
-| [Plague's Media Studio](https://github.com/kaotickj/plagues-media-studio) | Cross-platform media conversion and processing |
-| [D&D Game Manager 4](https://github.com/kaotickj/d-and-d-game-manager4) | Python-based tabletop campaign and character management |
-| [Plague's Blues Singer Genie](https://github.com/kaotickj/plagues-blues-singer-genie) | Creative tooling for blues artist and songwriting workflows |
+| [LinFo](https://github.com/kaotickj/LinFo) | Linux system inventory, security posture checks, and hardening reports |
+| [Password Genie](https://github.com/kaotickj/password-genie) | Password generation and encrypted password storage |
+| [Kaos CAPTCHA](https://github.com/kaotickj/Kaos-CAPTCHA) | Self-hosted PHP CAPTCHA generator for web forms |
+| [GameOver(lay) Security Checker](https://github.com/kaotickj/Check-for-CVE-2023-32629-GameOver-lay) | Ubuntu checks for OverlayFS exposure to CVE-2023-2640 and CVE-2023-32629 |
+| [Detecting Persistence on Windows](https://github.com/kaotickj/Detecting-Persistence-on-Windows-Computers-for-Non-Technical-Users) | Practical guide to spotting suspicious startup activity and signs of malware persistence |
 
 More projects: [GitHub repositories](https://github.com/kaotickj?tab=repositories)
 
