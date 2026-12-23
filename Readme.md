@@ -8,7 +8,7 @@ I'm Johnny Watts, also known as **Kaotick Jay**. Based in Southeast Tennessee, I
 
 I started writing text adventures in BASIC on a TRS-80 and Commodore 64 in the early 1980s. Today, I build practical security tools, desktop software, and local-AI-powered applications, while writing about security, privacy, and operational tradecraft.
 
-**Explore:** [Featured projects](#featured-projects) · [Cybersecurity](#cybersecurity) · [Publications](#publications) · [Community](#community-and-creative-work) · [Connect](#connect)
+**Explore:** [Featured projects](#featured-projects) · [Cybersecurity](#cybersecurity) · [Publications](#publications) · [Fallout 4 mods](#fallout-4-mods) · [Community](#community-and-creative-work) · [Connect](#connect)
 
 ## Featured projects
 
@@ -51,6 +51,18 @@ Books, guides, and articles I've authored or shared:
 - [Adapting the Moscow Rules for Cybersecurity](https://www.patreon.com/posts/131833455/)
 
 **In development:** *Cybersecurity Operations and Tradecraft: Advanced Tactics for Modern Threats* (working title).
+
+## Fallout 4 mods
+
+I develop mods and modding resources for Fallout 4 under the **Plagued Mods** name, with an emphasis on immersive quests, settlement building, custom assets, and in-universe experiences.
+
+| Mod | Description |
+| --- | --- |
+| [Project P.H.A.N.T.O.M.](https://plagued-mods.com/mod/?mod=fallout-4-project-phantom) | A story-driven questline with custom armor, equipment, and a working Reconstruction Fabricator |
+| [Commonwealth Armory Displays](https://plagued-mods.com/mod/?mod=fallout-4-commonwealth-armory-displays) | Customizable workshop figures for displaying armor and outfits on themed pedestals |
+| [RobCo Arcade Terminals](https://plagued-mods.com/mod/?mod=fallout-4-robco-arcade-terminals) | Buildable arcade terminals, including a playable interpretation of Jangles' Big Day |
+
+Visit [Plagued Mods](https://plagued-mods.com/) for my complete mod catalog, official downloads, installation instructions, and modding resources. For mod authors, my [Fallout 4 custom radio station guide](https://plagued-mods.com/resources/fallout-4-custom-radio-station-guide/) covers the station creation workflow.
 
 ## Community and creative work
 
